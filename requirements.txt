@@ -1,0 +1,5 @@
+numpy
+faiss-cpu
+PyMuPDF
+python-pptx
+sentence-transformers
